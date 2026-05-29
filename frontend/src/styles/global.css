@@ -1,0 +1,180 @@
+/* LITERARY STYLES & SPECIAL CLASSES */
+
+.poem-text {
+  font-family: var(--font-serif-read);
+  font-size: 1.25rem;
+  line-height: 2;
+  color: var(--text-primary);
+  white-space: pre-line;
+  letter-spacing: 0.02em;
+  font-style: italic;
+  text-align: center;
+  margin: 40px auto;
+  max-width: 600px;
+}
+
+.reading-pane {
+  font-family: var(--font-serif-read);
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: var(--text-primary);
+  letter-spacing: 0.01em;
+  max-width: 760px;
+  margin: 40px auto;
+  text-align: justify;
+}
+
+.reading-pane p {
+  margin-bottom: 24px;
+  text-indent: 2em;
+}
+
+/* LITERARY GLOW DIVIDER */
+.gold-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin: 32px auto;
+  width: 100%;
+  max-width: 300px;
+}
+
+.gold-divider::before,
+.gold-divider::after {
+  content: '';
+  height: 1px;
+  flex: 1;
+  background: linear-gradient(90deg, transparent, var(--accent-gold), transparent);
+}
+
+.gold-divider .star {
+  color: var(--accent-gold);
+  font-size: 0.75rem;
+  text-shadow: 0 0 8px var(--accent-gold);
+}
+
+/* DECORATIVE GLASS PANEL */
+.glass-panel {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-warm);
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: var(--shadow-warm);
+  transition: var(--transition-smooth);
+}
+
+.glass-panel:hover {
+  border-color: var(--accent-gold);
+  box-shadow: var(--shadow-gold), var(--shadow-warm);
+}
+
+/* SEARCH & CHIP LAYOUTS */
+.search-container {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.search-input {
+  width: 100%;
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-warm);
+  border-radius: 30px;
+  color: var(--text-primary);
+  padding: 14px 24px 14px 50px;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  transition: var(--transition-smooth);
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--accent-gold);
+  box-shadow: var(--shadow-gold);
+}
+
+.search-icon-btn {
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+}
+
+/* FILTER CHIPS */
+.chips-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin: 24px 0;
+}
+
+.chip {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-warm);
+  color: var(--text-secondary);
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 8px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.chip:hover, .chip.active {
+  border-color: var(--accent-gold);
+  color: var(--text-primary);
+  background-color: rgba(212, 175, 55, 0.1);
+}
+
+/* HERO QUOTE */
+.hero-quote-card {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 48px;
+  background: linear-gradient(180deg, var(--bg-secondary), rgba(27, 23, 19, 0.4));
+  border: 1px solid var(--border-warm);
+  border-radius: 24px;
+  box-shadow: var(--shadow-warm);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-quote-card::before {
+  content: '“';
+  position: absolute;
+  top: -20px;
+  left: 30px;
+  font-size: 10rem;
+  font-family: var(--font-serif-title);
+  color: rgba(212, 175, 55, 0.05);
+  line-height: 1;
+}
+
+.hero-quote-card blockquote {
+  font-family: var(--font-serif-read);
+  font-size: 1.5rem;
+  font-style: italic;
+  color: var(--text-primary);
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+
+.hero-quote-card cite {
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--accent-gold);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  font-style: normal;
+}
